@@ -5,6 +5,3 @@
 [submodule "BinaryEMVS"]
 	path = BinaryEMVS
 	url = https://github.com/cran/BinaryEMVS
-[submodule "OBMbpkg"]
-	path = OBMbpkg
-	url = https://github.com/cran/OBMbpkg
